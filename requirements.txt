@@ -1,0 +1,6 @@
+rapidocr>=3.0
+onnxruntime
+requests
+mss
+pillow
+numpy

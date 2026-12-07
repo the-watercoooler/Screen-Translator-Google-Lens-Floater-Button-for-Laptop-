@@ -1,0 +1,6 @@
+# Personal data - never commit
+saved/
+settings.json
+
+__pycache__/
+*.pyc
